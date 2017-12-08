@@ -23,3 +23,6 @@
 **Redactor Plugin Specific**
 * [Redactor Options](https://github.com/carstenschaefer/ImagerJs/wiki/Redactor-Options)
 * [Image Properties](https://github.com/carstenschaefer/ImagerJs/wiki/Image-Properties)
+
+**DEMO**
+* [ImagerJs - Redactor](https://carstenschaefer.github.io/ImagerJs/example/)
