@@ -25,4 +25,6 @@
 * [Image Properties](https://github.com/carstenschaefer/ImagerJs/wiki/Image-Properties)
 
 **DEMO**
-* [ImagerJs - Redactor](https://carstenschaefer.github.io/ImagerJs/example/)
+* [ImagerJs Standalone](https://carstenschaefer.github.io/ImagerJs/examples/standalone/)
+* [ImagerJs as a Redactor Plugin with custom load/save functions](https://carstenschaefer.github.io/ImagerJs/examples/remote-upload/)
+* [ImagerJs Standalone with custom load/save functions](https://carstenschaefer.github.io/ImagerJs/examples/standalone-save/)
