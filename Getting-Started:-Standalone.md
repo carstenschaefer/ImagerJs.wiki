@@ -7,7 +7,7 @@
 <html>
     <head>
         <link rel="stylesheet" href="fonts/font-awesome.min.css" />
-        <link rel="stylesheet" href="bootstrap-3.3.7/bootstrap.min.css" />
+        <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
         <link rel="stylesheet" href="imagerJs/imagerJs.min.css" />
     </head>
     <body>
@@ -37,6 +37,37 @@
         </script>
     </body>
 </html>
+```
+```
+root
+|
++--bootstrap
+|  |
+|  +--bootstrap.min.js
+|  |
++--fonts
+|  |
+|  +--font-awesome.min.css
+|  +--fontawesome-webfont.woff
+|  |
++--imagerJs
+|  |
+|  +--assets
+|  |  |
+|  |  +--border.gif
+|  |  +--cursor-fa-rotate-right.cur
+|  |  +--transparent.png
+|  |  
+|  +--imagerJs.min.css
+|  +--imagerJs.min.js
+|  +--ImagerJsLocalization.js
+|
++--jQuery
+|  |
+|  +--jquery.min.js
+|
++--imagerJsConfig
++--index.html
 ```
 ### Script: imagerJsConfig.js
 ```
