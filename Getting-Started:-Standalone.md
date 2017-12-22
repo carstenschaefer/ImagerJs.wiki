@@ -6,7 +6,8 @@
 <!DOCTYPE HTML>
 <html>
     <head>
-        <link rel="stylesheet" href="font-awesome/4.2.0/css/font-awesome.min.css" />
+        <link rel="stylesheet" href="font-awesome-4.2.0/font-awesome.min.css" />
+        <link rel="stylesheet" href="bootstrap-3.3.7/bootstrap.min.css" />
         <link rel="stylesheet" href="imagerJs/imagerJs.min.css" />
     </head>
     <body>
